@@ -1,0 +1,14 @@
+/Users/mojdehbeyzavi/Documents/Projects/w40_Level_2_3/bin/Debug/net8.0/w40_Level_2_3
+/Users/mojdehbeyzavi/Documents/Projects/w40_Level_2_3/bin/Debug/net8.0/w40_Level_2_3.deps.json
+/Users/mojdehbeyzavi/Documents/Projects/w40_Level_2_3/bin/Debug/net8.0/w40_Level_2_3.runtimeconfig.json
+/Users/mojdehbeyzavi/Documents/Projects/w40_Level_2_3/bin/Debug/net8.0/w40_Level_2_3.dll
+/Users/mojdehbeyzavi/Documents/Projects/w40_Level_2_3/bin/Debug/net8.0/w40_Level_2_3.pdb
+/Users/mojdehbeyzavi/Documents/Projects/w40_Level_2_3/obj/Debug/net8.0/w40_Level_2_3.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mojdehbeyzavi/Documents/Projects/w40_Level_2_3/obj/Debug/net8.0/w40_Level_2_3.AssemblyInfoInputs.cache
+/Users/mojdehbeyzavi/Documents/Projects/w40_Level_2_3/obj/Debug/net8.0/w40_Level_2_3.AssemblyInfo.cs
+/Users/mojdehbeyzavi/Documents/Projects/w40_Level_2_3/obj/Debug/net8.0/w40_Level_2_3.csproj.CoreCompileInputs.cache
+/Users/mojdehbeyzavi/Documents/Projects/w40_Level_2_3/obj/Debug/net8.0/w40_Level_2_3.dll
+/Users/mojdehbeyzavi/Documents/Projects/w40_Level_2_3/obj/Debug/net8.0/refint/w40_Level_2_3.dll
+/Users/mojdehbeyzavi/Documents/Projects/w40_Level_2_3/obj/Debug/net8.0/w40_Level_2_3.pdb
+/Users/mojdehbeyzavi/Documents/Projects/w40_Level_2_3/obj/Debug/net8.0/w40_Level_2_3.genruntimeconfig.cache
+/Users/mojdehbeyzavi/Documents/Projects/w40_Level_2_3/obj/Debug/net8.0/ref/w40_Level_2_3.dll
