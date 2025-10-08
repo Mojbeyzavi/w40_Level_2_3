@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/Users/mojdehbeyzavi/Documents/Projects/w40_Level_2_3/w40_Level_2_3.csproj",
+      "projectUniqueName": "/Users/mojdehbeyzavi/Documents/week40-Level2-3/w40_Level_2_3/w40_Level_2_3.csproj",
       "projectName": "w40_Level_2_3",
-      "projectPath": "/Users/mojdehbeyzavi/Documents/Projects/w40_Level_2_3/w40_Level_2_3.csproj",
+      "projectPath": "/Users/mojdehbeyzavi/Documents/week40-Level2-3/w40_Level_2_3/w40_Level_2_3.csproj",
       "packagesPath": "/Users/mojdehbeyzavi/.nuget/packages/",
-      "outputPath": "/Users/mojdehbeyzavi/Documents/Projects/w40_Level_2_3/obj/",
+      "outputPath": "/Users/mojdehbeyzavi/Documents/week40-Level2-3/w40_Level_2_3/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/Users/mojdehbeyzavi/.nuget/NuGet/NuGet.Config"
